@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Memo | 포트폴리오 | 정태희</title>
-<meta name="description" content="메모장의 간편함에 폴더 목록과 이미지 삽입을 더한 Windows용 오프라인 메모 앱 My Memo를 기획하고, Claude Code와 협업해 설계·구현·검증을 거쳐 v1.0.0 출시, 스티커 메모를 더한 v1.1.0 업데이트까지 진행한 프로젝트 상세입니다.">
+<meta name="description" content="메모장의 간편함에 폴더 목록과 이미지 삽입을 더한 Windows용 오프라인 메모 앱 My Memo를 기획하고, Claude Code와 협업해 설계·구현·검증을 거쳐 v1.0.0 출시 후 스티커 메모(v1.1.0), 메모 고정·다크 모드(v1.2.0) 업데이트까지 진행한 프로젝트 상세입니다.">
 <meta property="og:title" content="My Memo | 포트폴리오 | 정태희">
-<meta property="og:description" content="메모장의 간편함에 폴더 목록과 이미지 삽입을 더한 Windows용 오프라인 메모 앱 My Memo를 기획하고, Claude Code와 협업해 설계·구현·검증을 거쳐 v1.0.0 출시, 스티커 메모를 더한 v1.1.0 업데이트까지 진행한 프로젝트 상세입니다.">
+<meta property="og:description" content="메모장의 간편함에 폴더 목록과 이미지 삽입을 더한 Windows용 오프라인 메모 앱 My Memo를 기획하고, Claude Code와 협업해 설계·구현·검증을 거쳐 v1.0.0 출시 후 스티커 메모(v1.1.0), 메모 고정·다크 모드(v1.2.0) 업데이트까지 진행한 프로젝트 상세입니다.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://tigrelli.com/portfolio/my-memo.html">
 <link rel="icon" href="/assets/images/favicon/favicon.ico" sizes="any">
@@ -32,16 +32,16 @@
       <h1 class="page-title">My Memo</h1>
       <p class="detail-subtitle">메모장의 간편함에 폴더 목록과 이미지 삽입을 더한 Windows용 오프라인 메모 앱</p>
       <dl class="detail-meta-row">
-        <div><dt>기간</dt><dd>2026.11.13 &ndash; 2026.12.01 (v1.0.0 11.21 &middot; v1.1.0 12.01 출시)</dd></div>
+        <div><dt>기간</dt><dd>2026.11.13 &ndash; 2026.12.10 (v1.0.0 11.21 &middot; v1.1.0 12.01 &middot; v1.2.0 12.10 출시)</dd></div>
         <div><dt>역할</dt><dd>PM &middot; 기획 &middot; AI 개발 협업</dd></div>
         <div><dt>유형</dt><dd>개인 프로젝트 &middot; Windows 데스크톱 앱</dd></div>
         <div><dt>기술</dt><dd>Tauri 2 &middot; Rust &middot; React &middot; TypeScript &middot; TipTap</dd></div>
       </dl>
       <div class="detail-links">
-        <a class="detail-link-btn detail-link-btn--accent" href="../assets/downloads/my-memo-v1.1.0.zip" download="MyMemo_v1.1.0.zip">v1.1.0 설치 파일 + 설명서 다운로드 (ZIP, 4.1MB) &darr;</a>
-        <a class="detail-link-btn detail-link-btn--green" href="../assets/downloads/my-memo-guide.pdf" download="MyMemo_소개및사용설명서_v1.1.pdf">사용설명서만 다운로드 (PDF, 2.5MB) &darr;</a>
+        <a class="detail-link-btn detail-link-btn--accent" href="../assets/downloads/my-memo-v1.2.0.zip" download="MyMemo_v1.2.0.zip">v1.2.0 설치 파일 + 설명서 다운로드 (ZIP, 4.2MB) &darr;</a>
+        <a class="detail-link-btn detail-link-btn--green" href="../assets/downloads/my-memo-guide.pdf" download="MyMemo_소개및사용설명서_v1.2.pdf">사용설명서만 다운로드 (PDF, 2.6MB) &darr;</a>
       </div>
-      <p class="doc-notice" style="margin-top:16px;">&#8251; Windows 10(21H2 이상)&middot;11 64비트용입니다. 코드 서명을 하지 않은 개인용 설치 파일이라 처음 실행 시 SmartScreen 경고가 나오면 [추가 정보] &rarr; [실행]을 누르세요. v1.0.0이 설치되어 있다면 그대로 덮어 설치하면 메모와 설정이 유지됩니다.</p>
+      <p class="doc-notice" style="margin-top:16px;">&#8251; Windows 10(21H2 이상)&middot;11 64비트용입니다. 코드 서명을 하지 않은 개인용 설치 파일이라 처음 실행 시 SmartScreen 경고가 나오면 [추가 정보] &rarr; [실행]을 누르세요. 이전 버전(v1.0.0&middot;v1.1.0)이 설치되어 있다면 그대로 덮어 설치하면 메모와 설정이 유지됩니다.</p>
     </section>
 
     <section class="section">
@@ -119,7 +119,7 @@
         <p>PRD와 기술 설계를 합친 최종설계서(기능 F-01~F-19, 처리 규칙 R-xx)와 화면설계서(S-01~S-12)를 먼저 확정한 뒤, Claude Code와 함께 구현했습니다.</p>
         <p>v1.0.0까지 개발은 17개 section, 141개 task로 나누고, task마다 Claude Code가 완료 보고를 하면 직접 확인해 승인한 뒤에만 다음 task로 넘어가도록 했습니다. 커밋도 section 단위로 승인 후에만 진행했습니다.</p>
         <p>설계서에 없는 결정이 필요하면 AI가 임의로 정하지 않고 &lsquo;결정 대기&rsquo; 표에 권장안과 함께 올리도록 해, 기술 선택&middot;예외 처리 같은 판단을 PM이 기록으로 남기며 결정했습니다.</p>
-        <p>v1.1.0도 같은 방식으로 설계서(기능 F-20~F-23, 규칙 R-47~R-59)와 화면설계서를 먼저 갱신한 뒤, 4개 section(S17~S20)으로 나눠 진행했습니다.</p>
+        <p>v1.1.0도 같은 방식으로 설계서(기능 F-20~F-23, 규칙 R-47~R-59)와 화면설계서를 먼저 갱신한 뒤, 4개 section(S17~S20)으로 나눠 진행했습니다. v1.2.0은 설계서 v1.5(기능 F-24~F-25, 규칙 R-60~R-67)를 기준으로 6개 section(S21~S26)으로 진행했고, 진행 중 범위를 추가할 때도 결정 대기(D-98~D-111)에 먼저 올려 결정한 뒤 반영했습니다.</p>
         <p class="detail-keypoint">테스트 이름에 규칙 ID를 넣어 요구사항 &rarr; 규칙 &rarr; 자동 테스트 &rarr; 수용 기준을 추적할 수 있게 했습니다.</p>
       </div>
     </section>
@@ -148,19 +148,39 @@
       </div>
     </section>
 
+    <section class="section challenge">
+      <p class="challenge-label">v1.2.0 업데이트</p>
+      <h2 class="challenge-title">메모 고정&middot;다크 모드와 다른 문서의 이미지 표시</h2>
+      <p class="challenge-lead">v1.1을 쓰며 나온 불편을 다듬고, 자주 보는 메모를 위로 고정하고, 어두운 화면과 다른 프로그램으로 만든 문서 폴더까지 다룰 수 있게 했습니다.</p>
+      <ul class="result-grid">
+        <li><strong>메모 고정</strong> &mdash; 메모 메뉴 [고정]으로 목록 맨 위 &lsquo;고정&rsquo; 구역에 표시. 파일은 옮기지 않고, 이름 변경&middot;이동도 따라감</li>
+        <li><strong>화면 모드</strong> &mdash; 밝게 / 어둡게 / 시스템(기본). 스티커 5색도 어두운 버전을 따로 두고, 인쇄&middot;HTML 내보내기는 항상 밝게</li>
+        <li><strong>다른 문서의 이미지&middot;SVG</strong> &mdash; 외부 문서의 <code>.assets</code> 밖 이미지 링크도 표시하되 저장 폴더 안만 허용, SVG는 스크립트 없이 그림으로만 표시</li>
+        <li><strong>v1.1 다듬기</strong> &mdash; 숨길 때 화면 닫기(대기 메모리 약 90MB &rarr; 4.8MB), 백업에 스티커 목록 포함&middot;복원, 검색 목록 나눠 그리기</li>
+      </ul>
+      <p class="detail-keypoint axis-result">고정&middot;화면 모드 정보도 앱 설정 폴더(AppData)에만 두고, 외부 문서의 이미지 파일은 앱이 옮기거나 지우지 않도록 해 &lsquo;파일이 곧 데이터&rsquo; 원칙을 v1.2에서도 지켰습니다.</p>
+      <p class="challenge-gallery-label">관련 화면</p>
+      <div class="detail-gallery">
+          <figure class="detail-gallery-item">
+            <a href="../assets/images/my-memo-dark-pin.webp" target="_blank" rel="noopener"><img src="../assets/images/my-memo-dark-pin.webp" alt="어두운 화면 모드의 메인 창 — 목록 맨 위 고정 구역, 본문에 다른 문서 폴더의 사진과 SVG 구성도 표시" loading="lazy"></a>
+            <figcaption>어두운 화면 모드 &middot; 고정 구역 &middot; 외부 이미지&middot;SVG</figcaption>
+          </figure>
+      </div>
+    </section>
+
     <section class="section">
       <h2 class="section-heading">결과</h2>
       <div class="stat-row">
-        <div class="stat-card"><div class="stat-num">39 / 39</div><div class="stat-label">수용 기준 통과 (v1.0 27 &middot; v1.1 12, 설치판)</div></div>
-        <div class="stat-card"><div class="stat-num">1,536건</div><div class="stat-label">자동 테스트 통과 (Rust 904 &middot; 화면 632)</div></div>
-        <div class="stat-card"><div class="stat-num">88MB</div><div class="stat-label">대기 메모리 (목표 150MB 이하)</div></div>
+        <div class="stat-card"><div class="stat-num">51 / 52</div><div class="stat-label">수용 기준 통과 (v1.0 27 &middot; v1.1 12 &middot; v1.2 13, 제거&middot;재설치 1개 미확인)</div></div>
+        <div class="stat-card"><div class="stat-num">1,638건</div><div class="stat-label">자동 테스트 통과 (Rust 972 &middot; 화면 666)</div></div>
+        <div class="stat-card"><div class="stat-num">90MB</div><div class="stat-label">대기 메모리 (목표 150MB 이하, 숨김&middot;닫기 시 4.8MB)</div></div>
       </div>
       <ul class="result-grid">
-        <li><strong>v1.0.0</strong>(11.21) &rarr; <strong>v1.1.0</strong>(12.01) 설치 파일(NSIS) 출시, 덮어 설치&middot;제거&middot;재설치 시 메모 유지 확인</li>
+        <li><strong>v1.0.0</strong>(11.21) &rarr; <strong>v1.1.0</strong>(12.01) &rarr; <strong>v1.2.0</strong>(12.10) 설치 파일(NSIS) 출시, 덮어 설치 업데이트 시 메모&middot;스티커 유지 확인</li>
         <li>메모 1,000개 환경에서 <strong>성능 목표 충족</strong> &mdash; 실행 후 마지막 메모 표시 약 1초, 메모 전환 최대 27ms, 검색 151ms</li>
-        <li>스티커 1개당 추가 메모리 <strong>약 15MB</strong>(목표 20MB 이하), 숨김&middot;스티커 10개 대기 시 CPU 0.01% 이하</li>
+        <li>스티커 1개당 추가 메모리 <strong>약 12.4MB</strong>(목표 20MB 이하), 숨김&middot;스티커 10개 대기 시 CPU 0.01% 이하</li>
         <li>앱이 만드는 <strong>네트워크 요청 0건</strong>, 인터넷 없이 모든 기능 동작</li>
-        <li>소개 및 사용 설명서 작성 (v1.1 개정)</li>
+        <li>소개 및 사용 설명서 작성 (v1.2 개정)</li>
       </ul>
     </section>
 
@@ -171,7 +191,7 @@
           <p class="retro-lead">AI와 개발 속도를 맞추려면, 무엇을 만들지보다 &lsquo;무엇을 만들지 않을지&rsquo;와 &lsquo;어떻게 확인할지&rsquo;를 먼저 정해 두는 것이 중요했습니다.</p>
           <p>서식 도구, 클라우드 동기화, 로그인처럼 v1.0에서 제외할 범위를 설계서에 명시하고, 설계서에 없는 기능은 추가하지 않는다는 원칙을 두어 범위가 흔들리지 않게 했습니다.</p>
           <p>또한 기능마다 수용 기준과 테스트를 연결해 두었기 때문에, 구현 결과가 많아져도 무엇이 확인되었고 무엇이 남았는지 PM이 판단할 수 있었습니다.</p>
-          <p>이 연결은 v1.1 업데이트에서 효과가 컸습니다. 기존 수용 기준 27개 중 v1.1 변경이 닿은 항목만 골라 직접 다시 확인하고, 나머지는 자동 테스트와 v1.0 확인 결과로 갈음해 회귀 확인 범위를 좁힐 수 있었습니다.</p>
+          <p>이 연결은 v1.1 업데이트에서 효과가 컸습니다. 기존 수용 기준 27개 중 v1.1 변경이 닿은 항목만 골라 직접 다시 확인하고, 나머지는 자동 테스트와 v1.0 확인 결과로 갈음해 회귀 확인 범위를 좁힐 수 있었습니다. v1.2에서도 같은 방식으로 52개 수용 기준 중 변경이 닿은 7개만 직접 다시 확인했습니다.</p>
         </div>
       </div>
     </section>
